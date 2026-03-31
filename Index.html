@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Special Surprise</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #1e3c72, #2a5298);
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      background: rgba(0,0,0,0.5);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.6);
+      max-width: 500px;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.3em;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff6b6b;
+      color: white;
+      font-size: 1.1em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container" id="start">
+    <h1>🎁 Click to Reveal Your Surprise</h1>
+    <button onclick="showPrank()">Open Surprise</button>
+  </div>
+
+  <div class="container hidden" id="prank">
+    <h1>😂 April Fools!!!</h1>
+    <p>Got you!!! But don’t worry… your real surprise is even better 😏✨</p>
+  </div>
+
+  <script>
+    function showPrank() {
+      document.getElementById('start').classList.add('hidden');
+      document.getElementById('prank').classList.remove('hidden');
+    }
+  </script>
+
+</body>
+</html>
